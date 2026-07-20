@@ -4,7 +4,6 @@
 ブラウザ上で高速かつ直感的に IP アドレス計算、サブネット分割、VLSM 設計、IPv4/IPv6 変換を行えます。
 
 ![SubnetCalc Pro](https://img.shields.io/badge/Status-Ready-brightgreen)
-![License](https://img.shields.io/badge/License-MIT-blue)
 ![Tech Stack](https://img.shields.io/badge/Tech-HTML%20%2F%20CSS%20%2F%20JavaScript-orange)
 
 ---
@@ -46,7 +45,7 @@
 
 1. 本リポジトリをダウンロードまたはクローンします。
    ```bash
-   git clone https://github.com/your-username/subnetcalc-pro.git
+   git clone https://github.com/ny-inoue/subnetcalc-pro.git
    ```
 2. `index.html` をお持ちのブラウザ（Chrome, Edge, Firefox, Safari 等）で開きます。
 
